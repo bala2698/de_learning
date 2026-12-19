@@ -26,3 +26,8 @@ where order_date >= date_sub('2026-12-16', interval 10 day);
 #7 Orders placed in the first 5 days of December (use DAY()).
 
 SELECT * FROM orders WHERE DAY(order_date) <= 5;
+
+#interview For each city, find the first order date, the last order date, and the number of days between them. Show the longest gap first.
+select min(order_date),max(order_date),datediff(max(order_date),min(order_date)) as daysbetween,city from orders
+group by city
+ORDER BY daysbetween DESC;

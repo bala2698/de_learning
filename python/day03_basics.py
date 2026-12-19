@@ -36,3 +36,9 @@ else:
     print("odd")
 
 # %%
+print(int(9.99))
+# %%
+a="5"
+b="8"
+print(int(a)+int(b))
+# %%
